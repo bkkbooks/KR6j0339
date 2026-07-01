@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR6j0339/T/v1
+canonical_location: https://kanripo.org/bkk/KR6j0339/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 普賢金剛薩埵略瑜伽念誦儀軌
+  identifiers:
+    krp: KR6j0339
+    cbeta: T20n1124
+    cbeta_old_id: T20n1124
+    authorityid: CA0002498
+    json_key: T1124
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T20/T20n1124.xml
+    old_id: T20n1124
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0339_000-T.yaml, hash: 'sha256:4cd1f38f78a3446edab3912bb326e3b148e55cba747be6412d349696ce0dab22'}
+  - {seq: 1, filename: KR6j0339_001-T.yaml, hash: 'sha256:2e697e376351078664df7081e1635f0c7a714e3a098db27c33acd92d6d3c176e'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6j0339_000-T.markers.yaml, hash: 'sha256:7e0fbb799966ff6b0dc96cc1789f9eb9d7115067a9c593b038d47172030ec1e5'}
+  - {seq: 1, role: markers, filename: assets/KR6j0339_001-T.markers.yaml, hash: 'sha256:baebef86a703cf83d9b026c7a60bcb7ab3cb3990734ff1f7dba7f0ead36ff38e'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0339_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 3936
+  label: '普賢金剛薩埵略瑜伽念誦儀
+
+    軌'
+  type: juan
+  level: 1
+hash: sha256:1f72d649acfbc227224147f1227d3d6f788809c780213024db6c67041e1e32f6

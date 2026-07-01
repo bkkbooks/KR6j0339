@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0339/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 普賢金剛薩埵略瑜伽念誦儀軌
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T20/T20n1124.xml
+    old_id: T20n1124
+hash: sha256:4cd1f38f78a3446edab3912bb326e3b148e55cba747be6412d349696ce0dab22
