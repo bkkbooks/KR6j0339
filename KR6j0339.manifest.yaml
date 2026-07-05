@@ -31,9 +31,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0339_000.yaml, hash: 'sha256:4cd1f38f78a3446edab3912bb326e3b148e55cba747be6412d349696ce0dab22'}
-  - {seq: 1, filename: KR6j0339_001.yaml, hash: 'sha256:ff268bbcded89da67ce7ef23c0a397f8733d14d6df757088f7368e7cd45f04eb'}
+  - {seq: 1, filename: KR6j0339_001.yaml, hash: 'sha256:2e697e376351078664df7081e1635f0c7a714e3a098db27c33acd92d6d3c176e'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0339_001.markers.yaml, hash: 'sha256:c6b96da5ee7fe91b035b6c27bf6f31dda9aedb981a809b90bdef7c65ec37a355'}
+  - {seq: 0, role: markers, filename: assets/KR6j0339_000.markers.yaml, hash: 'sha256:851f998bee0b3e46e4061057455ac0994686c00b36de8bfad749c6f346c8a5af'}
+  - {seq: 1, role: markers, filename: assets/KR6j0339_001.markers.yaml, hash: 'sha256:d83243d30a505428c60570ccf4ba19c426da056ef4e3d9841487b4082819514a'}
 table_of_contents:
 - ref:
     seq: 1
@@ -47,7 +48,4 @@ table_of_contents:
     軌'
   type: juan
   level: 1
-hash: sha256:6d63a7c384bf8a2784cbc99cf2bd603427380a11f7339abba5e32653eaab79fb
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:b988df29cc081ffac3030ee4f036ab115f5b848599fd49b61c45081810190572
