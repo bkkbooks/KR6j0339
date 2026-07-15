@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6j0339/v1
 canonical_location: https://kanripo.org/bkk/KR6j0339/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 普賢金剛薩埵略瑜伽念誦儀軌
   identifiers:
@@ -31,10 +31,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0339_000.yaml, hash: 'sha256:4cd1f38f78a3446edab3912bb326e3b148e55cba747be6412d349696ce0dab22'}
-  - {seq: 1, filename: KR6j0339_001.yaml, hash: 'sha256:2e697e376351078664df7081e1635f0c7a714e3a098db27c33acd92d6d3c176e'}
+  - {seq: 1, filename: KR6j0339_001.yaml, hash: 'sha256:d18a56cbe2bfe921ef19978c934ac9fe9cdb38907613d9c2915112f691417382'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6j0339_000.markers.yaml, hash: 'sha256:851f998bee0b3e46e4061057455ac0994686c00b36de8bfad749c6f346c8a5af'}
-  - {seq: 1, role: markers, filename: assets/KR6j0339_001.markers.yaml, hash: 'sha256:d83243d30a505428c60570ccf4ba19c426da056ef4e3d9841487b4082819514a'}
+  - {seq: 1, role: markers, filename: assets/KR6j0339_001.markers.yaml, hash: 'sha256:1fad8a368505b79c65ab61bbc49e890414c4521db4d2905b469c762192be48bc'}
 table_of_contents:
 - ref:
     seq: 1
@@ -48,4 +48,7 @@ table_of_contents:
     軌'
   type: juan
   level: 1
-hash: sha256:b988df29cc081ffac3030ee4f036ab115f5b848599fd49b61c45081810190572
+hash: sha256:c6453a730ca26c7f03960ada30050c6bdc9faee7ecbe3044a6001267219c43b1
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
